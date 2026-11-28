@@ -21,7 +21,7 @@ npx tsc --init
 # 3. run a dummy hello typescript
 npx tsc
 
-node ./dist/hello.js
+node --env-file=.env ./dist/hello.js
 ```
 
 <!-- Reference -->
