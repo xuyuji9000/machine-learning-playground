@@ -1,0 +1,21 @@
+{
+  "name": "01_pi-durable_with-sqlite",
+  "version": "1.0.0",
+  "description": "I need a pi durable \"hello world\" example.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@earendil-works/chord": "^1.7.0",
+    "@earendil-works/pi-ai": "^1.7.0",
+    "@earendil-works/pi-durable": "^1.7.0"
+  }
+}
