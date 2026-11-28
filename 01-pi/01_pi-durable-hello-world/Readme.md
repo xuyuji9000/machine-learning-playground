@@ -21,7 +21,7 @@ npx tsc --init
 # 3. run a dummy hello typescript
 npx tsc
 
-node ./dist/dummy-hello.js
+node ./dist/hello.js
 ```
 
 <!-- Reference -->
